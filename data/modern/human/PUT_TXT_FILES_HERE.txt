@@ -1,0 +1,2 @@
+Put human-written texts here as .txt files (one document per file).
+Used as extra TRAINING data.

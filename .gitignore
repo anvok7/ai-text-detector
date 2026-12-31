@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+data/external/**/*.parquet
+data/external/**/*.xlsx
+data/external/**/*.csv
+data/external/**/.cache/
+data/processed/*.csv

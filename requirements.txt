@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn==1.8.0   # the saved model was pickled with this version
+joblib
+pyarrow
+openpyxl
+matplotlib
+streamlit
+huggingface_hub

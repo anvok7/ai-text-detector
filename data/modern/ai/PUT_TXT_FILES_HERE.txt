@@ -1,0 +1,2 @@
+Create one sub-folder per AI model (e.g. gemini, chatgpt, claude) and put its outputs as .txt files.
+Used as extra TRAINING data.

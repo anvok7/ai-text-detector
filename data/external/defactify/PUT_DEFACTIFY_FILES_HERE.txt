@@ -1,0 +1,1 @@
+Put the Defactify train/validation/test parquet (or csv) files here, or change DEFACTIFY_PATH in config.py.

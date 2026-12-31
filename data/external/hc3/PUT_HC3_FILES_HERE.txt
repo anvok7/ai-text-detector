@@ -1,0 +1,1 @@
+Put the HC3 file(s) here (e.g. all.jsonl or the parquet file), or change HC3_PATH in config.py.

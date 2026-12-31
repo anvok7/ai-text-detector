@@ -1,0 +1,40 @@
+{
+  "trained_at": "2026-12-31T11:19:29",
+  "sklearn_version": "1.8.0",
+  "training_rows": 79689,
+  "rows_by_source": {
+    "defactify": 31037,
+    "hc3_reddit_eli5": 27988,
+    "ahaitd": 10910,
+    "hc3_finance": 4601,
+    "hc3_open_qa": 2887,
+    "hc3_medicine": 1376,
+    "hc3_wiki_csai": 890
+  },
+  "ai_generators": [
+    "GPT-4o",
+    "Gemma-2-9B",
+    "Llama-8B",
+    "Mistral-7B",
+    "Qwen-2-72B",
+    "Yi-Large",
+    "chatgpt",
+    "chatgpt-3.5",
+    "davinci",
+    "flan_t5",
+    "gpt-3",
+    "gpt-3.5",
+    "gpt-4",
+    "gpt2",
+    "opt-iml",
+    "paraphrase"
+  ],
+  "flatten_formatting": true,
+  "heldout_accuracy": 0.9526954771340505,
+  "heldout_auc": 0.9916255338363746,
+  "realworld_accuracy": null,
+  "thresholds": {
+    "ai_high": 0.7,
+    "ai_low": 0.3
+  }
+}
